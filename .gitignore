@@ -1,0 +1,34 @@
+# --- data (never commit: multi-GB and licence-restricted) --------------------
+data/
+outputs/
+*.nc
+*.tif
+*.tiff
+
+# --- per-run artifacts ------------------------------------------------------
+chla_*.csv
+chla_*.json
+chla_*.xlsx
+chla_*.log
+chla_*.txt
+Paper_Figures_*/
+Reports_*/
+Table_Section_*/
+_cache_*/
+
+# --- python -----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- editors / OS -----------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
