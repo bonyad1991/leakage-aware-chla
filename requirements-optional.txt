@@ -1,0 +1,9 @@
+# Optional extras. Install with:  pip install -r requirements-optional.txt
+#
+# Each one switches on a section that otherwise reports "skipped".
+# The core study runs without any of them.
+
+netCDF4>=1.6     # real-satellite validation (reads the ACOLITE L2R product)
+pyproj>=3.5      # geodesic distance in the spatial-linkage audit
+torch>=2.0       # mixture-density-network uncertainty benchmark
+shap>=0.44       # outer-fold SHAP attribution
