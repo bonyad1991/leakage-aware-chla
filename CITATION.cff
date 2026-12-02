@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the article below."
+message: "If you use this software, please cite this repository."
 type: software
 title: "leakage-aware-chla: chlorophyll-a retrieval with leakage-audited validation"
 version: 1.0.0
 date-released: "2026-12-02"
 license: MIT
 authors:
-  - family-names: "<SURNAME>"
-    given-names: "<GIVEN NAME>"
-    affiliation: "<AFFILIATION>"
-    orcid: "https://orcid.org/<ORCID>"
+  - family-names: Ahmadi
+    given-names: Bonyad
+    affiliation: "Department of Environmental Science and Engineering, Faculty of Natural Resources and Marine Sciences, Tarbiat Modares University, Noor, Iran"
+    orcid: "https://orcid.org/0000-0002-4847-9036"
 repository-code: "https://github.com/bonyad1991/leakage-aware-chla"
 keywords:
   - chlorophyll-a
@@ -19,10 +19,3 @@ keywords:
   - data leakage
   - spatial cross-validation
   - conformal prediction
-  - inland waters
-preferred-citation:
-  type: article
-  title: "<PAPER TITLE>"
-  journal: "Ecological Informatics"
-  year: <YEAR>
-  doi: "<DOI>"
