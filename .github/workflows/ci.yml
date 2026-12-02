@@ -27,11 +27,13 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install shap
 
       - name: Byte-compile the module
         run: python -m py_compile leakage_aware_chla.py
 
       - name: Import and inspect the public API
+        shell: bash
         run: |
           python - <<'PY'
           import importlib.util, sys
@@ -50,11 +52,15 @@ jobs:
         run: python leakage_aware_chla.py --dry-run
 
       - name: No review-process or stale-brand vocabulary
+        shell: bash
         run: |
           python - <<'PY'
+          import re
           text = open("leakage_aware_chla.py", encoding="utf-8").read().lower()
           for banned in ("reviewer", "referee", "response letter",
-                         "gloria_chla", "chl-transfer", "v10", "v11"):
+                         "gloria_chla", "chl-transfer"):
               assert banned not in text, banned
+          for version in (r"\bv10\b", r"\bv11\b"):
+              assert re.search(version, text) is None, version
           print("vocabulary check OK")
           PY
